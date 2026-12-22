@@ -12,4 +12,4 @@ Run `python3 main.py` to write `/output/entry.txt` without a trailing newline. T
 
 ## Why it works
 
-The phone sounds considerate right up until the flight time. All it has to do to ruin your morning is die in its sleep.
+The joke needs no setup because everyone has trusted a dying phone with an alarm. The phone sounds considerate right up until the flight time. All it has to do to ruin your morning is die in its sleep.
